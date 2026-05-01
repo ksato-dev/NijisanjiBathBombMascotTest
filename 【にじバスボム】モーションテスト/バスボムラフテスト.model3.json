@@ -1,0 +1,22 @@
+{
+	"Version": 3,
+	"FileReferences": {
+		"Moc": "バスボムラフテスト.moc3",
+		"Textures": [
+			"バスボムラフテスト.1024/texture_00.png"
+		],
+		"DisplayInfo": "バスボムラフテスト.cdi3.json"
+	},
+	"Groups": [
+		{
+			"Target": "Parameter",
+			"Name": "LipSync",
+			"Ids": []
+		},
+		{
+			"Target": "Parameter",
+			"Name": "EyeBlink",
+			"Ids": []
+		}
+	]
+}

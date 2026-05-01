@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Unity generated
+BombLive2D/Library/
+BombLive2D/Temp/
+BombLive2D/Obj/
+BombLive2D/Build/
+BombLive2D/Builds/
+BombLive2D/Logs/
+BombLive2D/UserSettings/
+BombLive2D/MemoryCaptures/
+
+# Unity generated IDE files
+BombLive2D/*.csproj
+BombLive2D/*.sln
+BombLive2D/*.slnx
+
+# IDE
+.vscode/
+
+# Archives
+*.zip
+
+# Claude Code
+.claude/
